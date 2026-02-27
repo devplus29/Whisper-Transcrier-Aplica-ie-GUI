@@ -1,5 +1,11 @@
 # Whisper Transcrier - cu Învățare
 
+## 📸 Interfața aplicației
+
+<p align="center">
+  <img src="whisper.png" width="900">
+</p>
+
 Aplicație desktop pentru transcrierea fișierelor audio în text și subtitrări SRT, cu sistem de învățare care îmbunătățește precizia transcrierilor prin corecții personalizate.
 
 ## Caracteristici
