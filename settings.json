@@ -1,0 +1,27 @@
+{
+    "python.defaultInterpreterPath": "python3",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "**/.git": true
+    },
+    "files.watcherExclude": {
+        "**/__pycache__/**": true,
+        "**/modele/**": true,
+        "**/output/**": true
+    },
+    "editor.formatOnSave": true,
+    "editor.rulers": [80, 120],
+    "terminal.integrated.env.windows": {
+        "PYTHONIOENCODING": "utf-8"
+    },
+    "terminal.integrated.env.linux": {
+        "PYTHONIOENCODING": "utf-8"
+    },
+    "terminal.integrated.env.osx": {
+        "PYTHONIOENCODING": "utf-8"
+    }
+}
